@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memproses...</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f6;
+        }
+        .loader {
+            border: 6px solid #f3f3f3;
+            border-top: 6px solid #00529C; /* Warna Biru BRI */
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .text {
+            margin-top: 20px;
+            color: #333;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div style="text-align: center;">
+        <div class="loader" style="margin: 0 auto;"></div>
+        <div class="text">Memverifikasi data Anda...</div>
+    </div>
+
+    <script>
+        // Tunggu 2 detik, lalu alihkan ke situs asli BRI
+        setTimeout(function() {
+            window.location.href = 'https://ibank.bri.co.id/'; 
+            // Kamu bisa ganti URL di atas ke halaman asli yang kamu mau
+        }, 2000);
+    </script>
+</body>
+</html>
